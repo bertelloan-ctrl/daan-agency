@@ -1,11 +1,12 @@
 import { content, piece } from "@/lib/content";
 import { Lines } from "./ui/Lines";
 import { Media } from "./ui/Media";
-import { MetricsGraphic, PlanGraphic } from "./Visual";
+import { MetricsGraphic, PlanGraphic, WebGraphic } from "./Visual";
 
 function Visual({ id }: { id: string }) {
   if (id === "@metrics") return <MetricsGraphic />;
   if (id === "@plan") return <PlanGraphic />;
+  if (id === "@web") return <WebGraphic />;
   return <Media p={piece(id)} className="fill" />;
 }
 

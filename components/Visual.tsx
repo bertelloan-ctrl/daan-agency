@@ -40,3 +40,29 @@ export function MetricsGraphic() {
     </div>
   );
 }
+
+/** Navegador ilustrativo para el servicio de páginas web: una página con trabajo real que se desplaza sola. */
+export function WebGraphic() {
+  const shots = ["rest-flameado", "amelie-rubios", "konet-fade", "texas-ribs-antojo", "spa-terapeutico", "rest-sushi"]
+    .map((id) => content.library.find((p) => p.id === id)!)
+    .map((p) => p.poster ?? p.src);
+  const page = (
+    <>
+      <div className="web-nav"><i /><span /><span /><span /><b /></div>
+      <div className="web-hero"><i className="w1" /><i className="w2" /><i className="w3" /><b /></div>
+      <div className="web-grid">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {shots.map((s) => <img key={s} src={s} alt="" loading="lazy" />)}
+      </div>
+      <div className="web-cta"><i /><b /></div>
+    </>
+  );
+  return (
+    <div className="web" aria-hidden="true">
+      <div className="web-bar"><span /><span /><span /><em>tunegocio.com</em></div>
+      <div className="web-view">
+        <div className="web-page">{page}{page}</div>
+      </div>
+    </div>
+  );
+}

@@ -579,6 +579,12 @@
    "media": "texas-ribs-uniforme"
   },
   {
+   "name": "Páginas web",
+   "line": "Sitios rápidos, con tu marca y pensados para convertir visitas en mensajes y ventas.",
+   "includes": "Landing pages, sitios para negocios y tiendas en línea, conectados a WhatsApp y a tus campañas.",
+   "media": "@web"
+  },
+  {
    "name": "Análisis",
    "line": "Revisamos métricas, anuncios y contenido para entender qué funciona.",
    "includes": "Reportes de resultados, lectura de métricas y recomendaciones de ajuste.",
@@ -671,6 +677,12 @@
   "Estrategia",
   "Contenido",
   "Publicidad",
+  "Páginas web",
   "Resultados"
- ]
+ ],
+ "clientsStat": {
+  "value": 40,
+  "prefix": "+",
+  "label": "clientes ya pautan con nosotros"
+ }
 }
