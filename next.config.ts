@@ -1,19 +1,24 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  images: {
-    formats: ["image/avif", "image/webp"],
-    deviceSizes: [390, 430, 640, 828, 1080, 1280, 1600, 1920],
-  },
-  async headers() {
-    return [
-      {
-        // Videos e imágenes del portafolio: caché larga (cambia el nombre del archivo si lo reemplazas)
-        source: "/assets/:path*",
-        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+/**
+ * PREVIEW_EXPORT=1 genera una versión estática en /out para la vista previa.
+ * En Vercel (producción) se usa la configuración normal.
+ */
+const preview = process.env.PREVIEW_EXPORT === "1";
+
+const nextConfig: NextConfig = preview
+  ? { output: "export", images: { unoptimized: true } }
+  : {
+      images: { formats: ["image/avif", "image/webp"] },
+      async headers() {
+        return [
+          {
+            // Videos e imágenes: caché larga. Si reemplazas un archivo, cámbiale el nombre.
+            source: "/assets/:path*",
+            headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+          },
+        ];
       },
-    ];
-  },
-};
+    };
 
 export default nextConfig;
