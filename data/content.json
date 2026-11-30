@@ -1,0 +1,676 @@
+{
+ "library": [
+  {
+   "id": "amelie-admirada",
+   "kind": "video",
+   "src": "/assets/work/amelie-admirada.mp4",
+   "poster": "/assets/work/amelie-admirada.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reel de color",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-quemado",
+   "kind": "video",
+   "src": "/assets/work/amelie-quemado.mp4",
+   "poster": "/assets/work/amelie-quemado.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reel de tratamiento",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-reset",
+   "kind": "video",
+   "src": "/assets/work/amelie-reset.mp4",
+   "poster": "/assets/work/amelie-reset.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reset de color",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-cambio-look",
+   "kind": "video",
+   "src": "/assets/work/amelie-cambio-look.mp4",
+   "poster": "/assets/work/amelie-cambio-look.webp",
+   "client": "House Amelie Blanch",
+   "title": "Cambio de look",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-napoles",
+   "kind": "video",
+   "src": "/assets/work/amelie-napoles.mp4",
+   "poster": "/assets/work/amelie-napoles.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reel del salón",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-correccion",
+   "kind": "video",
+   "src": "/assets/work/amelie-correccion.mp4",
+   "poster": "/assets/work/amelie-correccion.webp",
+   "client": "House Amelie Blanch",
+   "title": "Corrección de color",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-rubios",
+   "kind": "video",
+   "src": "/assets/work/amelie-rubios.mp4",
+   "poster": "/assets/work/amelie-rubios.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reel de rubios",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-diagnostico",
+   "kind": "video",
+   "src": "/assets/work/amelie-diagnostico.mp4",
+   "poster": "/assets/work/amelie-diagnostico.webp",
+   "client": "House Amelie Blanch",
+   "title": "Diagnóstico de color",
+   "ratio": "9/16"
+  },
+  {
+   "id": "amelie-blanch-reel",
+   "kind": "video",
+   "src": "/assets/projects/amelie-blanch-reel.mp4",
+   "poster": "/assets/projects/amelie-blanch-reel.webp",
+   "client": "House Amelie Blanch",
+   "title": "Reel de barbería",
+   "ratio": "9/16"
+  },
+  {
+   "id": "coloracion-transformacion",
+   "kind": "video",
+   "src": "/assets/projects/coloracion-transformacion.mp4",
+   "poster": "/assets/projects/coloracion-transformacion.webp",
+   "client": "House Amelie Blanch",
+   "title": "Transformación de color",
+   "ratio": "9/16"
+  },
+  {
+   "id": "hair-magic-alisado",
+   "kind": "video",
+   "src": "/assets/work/hair-magic-alisado.mp4",
+   "poster": "/assets/work/hair-magic-alisado.webp",
+   "client": "Hair Magic",
+   "title": "Promo de alisado",
+   "ratio": "9/16"
+  },
+  {
+   "id": "hair-magic-buen-fin",
+   "kind": "video",
+   "src": "/assets/work/hair-magic-buen-fin.mp4",
+   "poster": "/assets/work/hair-magic-buen-fin.webp",
+   "client": "Hair Magic",
+   "title": "Campaña Buen Fin",
+   "ratio": "9/16"
+  },
+  {
+   "id": "hair-magic-hidratacion",
+   "kind": "video",
+   "src": "/assets/work/hair-magic-hidratacion.mp4",
+   "poster": "/assets/work/hair-magic-hidratacion.webp",
+   "client": "Hair Magic",
+   "title": "Promo de hidratación",
+   "ratio": "9/16"
+  },
+  {
+   "id": "konet-barba",
+   "kind": "video",
+   "src": "/assets/projects/konet-barba.mp4",
+   "poster": "/assets/projects/konet-barba.webp",
+   "client": "Kónet Barber Shop",
+   "title": "Arreglo de barba",
+   "ratio": "9/16"
+  },
+  {
+   "id": "konet-afeitado",
+   "kind": "video",
+   "src": "/assets/work/konet-afeitado.mp4",
+   "poster": "/assets/work/konet-afeitado.webp",
+   "client": "Kónet Barber Shop",
+   "title": "Afeitado clásico",
+   "ratio": "9/16"
+  },
+  {
+   "id": "konet-fade",
+   "kind": "video",
+   "src": "/assets/work/konet-fade.mp4",
+   "poster": "/assets/work/konet-fade.webp",
+   "client": "Kónet Barber Shop",
+   "title": "Corte y barba",
+   "ratio": "9/16"
+  },
+  {
+   "id": "konet-hidratacion",
+   "kind": "video",
+   "src": "/assets/work/konet-hidratacion.mp4",
+   "poster": "/assets/work/konet-hidratacion.webp",
+   "client": "Kónet Barber Shop",
+   "title": "Hidratación facial",
+   "ratio": "9/16"
+  },
+  {
+   "id": "spa-terapeutico",
+   "kind": "video",
+   "src": "/assets/work/spa-terapeutico.mp4",
+   "poster": "/assets/work/spa-terapeutico.webp",
+   "client": "House Amelie Blanch",
+   "title": "Masaje terapéutico",
+   "ratio": "9/16"
+  },
+  {
+   "id": "spa-espalda",
+   "kind": "video",
+   "src": "/assets/work/spa-espalda.mp4",
+   "poster": "/assets/work/spa-espalda.webp",
+   "client": "House Amelie Blanch",
+   "title": "Masaje de espalda",
+   "ratio": "9/16"
+  },
+  {
+   "id": "spa-facial",
+   "kind": "video",
+   "src": "/assets/work/spa-facial.mp4",
+   "poster": "/assets/work/spa-facial.webp",
+   "client": "House Amelie Blanch",
+   "title": "Facial",
+   "ratio": "9/16"
+  },
+  {
+   "id": "clinipod-personaje",
+   "kind": "video",
+   "src": "/assets/projects/clinipod-personaje.mp4",
+   "poster": "/assets/projects/clinipod-personaje.webp",
+   "client": "Clinipod",
+   "title": "Anuncio con personaje",
+   "ratio": "9/16"
+  },
+  {
+   "id": "clinipod-cuidado",
+   "kind": "video",
+   "src": "/assets/projects/clinipod-cuidado.mp4",
+   "poster": "/assets/projects/clinipod-cuidado.webp",
+   "client": "Clinipod",
+   "title": "Reel de servicio",
+   "ratio": "9/16"
+  },
+  {
+   "id": "clinipod-clinica",
+   "kind": "video",
+   "src": "/assets/projects/clinipod-clinica.mp4",
+   "poster": "/assets/projects/clinipod-clinica.webp",
+   "client": "Clinipod",
+   "title": "Video en clínica",
+   "ratio": "9/16"
+  },
+  {
+   "id": "podologia-fresa",
+   "kind": "video",
+   "src": "/assets/work/podologia-fresa.mp4",
+   "poster": "/assets/work/podologia-fresa.webp",
+   "client": "Podología",
+   "title": "Grabación de servicio",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-flameado",
+   "kind": "video",
+   "src": "/assets/work/rest-flameado.mp4",
+   "poster": "/assets/work/rest-flameado.webp",
+   "client": "Restaurante",
+   "title": "Sushi flameado",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-flameado-2",
+   "kind": "video",
+   "src": "/assets/work/rest-flameado-2.mp4",
+   "poster": "/assets/work/rest-flameado-2.webp",
+   "client": "Restaurante",
+   "title": "Flameado",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-trompo",
+   "kind": "video",
+   "src": "/assets/work/rest-trompo.mp4",
+   "poster": "/assets/work/rest-trompo.webp",
+   "client": "Restaurante",
+   "title": "Al carbón",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-sushi",
+   "kind": "video",
+   "src": "/assets/work/rest-sushi.mp4",
+   "poster": "/assets/work/rest-sushi.webp",
+   "client": "Restaurante",
+   "title": "Sushi",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-atun",
+   "kind": "video",
+   "src": "/assets/work/rest-atun.mp4",
+   "poster": "/assets/work/rest-atun.webp",
+   "client": "Restaurante",
+   "title": "Atún sellado",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-wok",
+   "kind": "video",
+   "src": "/assets/work/rest-wok.mp4",
+   "poster": "/assets/work/rest-wok.webp",
+   "client": "Restaurante",
+   "title": "Wok",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-tostada",
+   "kind": "video",
+   "src": "/assets/work/rest-tostada.mp4",
+   "poster": "/assets/work/rest-tostada.webp",
+   "client": "Restaurante",
+   "title": "Tostada",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-corte",
+   "kind": "video",
+   "src": "/assets/work/rest-corte.mp4",
+   "poster": "/assets/work/rest-corte.webp",
+   "client": "Restaurante",
+   "title": "Corte a la parrilla",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-plato",
+   "kind": "video",
+   "src": "/assets/work/rest-plato.mp4",
+   "poster": "/assets/work/rest-plato.webp",
+   "client": "Restaurante",
+   "title": "Emplatado",
+   "ratio": "9/16"
+  },
+  {
+   "id": "rest-costillas",
+   "kind": "video",
+   "src": "/assets/work/rest-costillas.mp4",
+   "poster": "/assets/work/rest-costillas.webp",
+   "client": "Restaurante",
+   "title": "Costillas",
+   "ratio": "9/16"
+  },
+  {
+   "id": "texas-ribs-antojo",
+   "kind": "video",
+   "src": "/assets/projects/texas-ribs-antojo.mp4",
+   "poster": "/assets/projects/texas-ribs-antojo.webp",
+   "client": "Texas Ribs",
+   "title": "Anuncio de producto",
+   "ratio": "9/16"
+  },
+  {
+   "id": "texas-ribs-reserva",
+   "kind": "video",
+   "src": "/assets/projects/texas-ribs-reserva.mp4",
+   "poster": "/assets/projects/texas-ribs-reserva.webp",
+   "client": "Texas Ribs",
+   "title": "Anuncio de promoción",
+   "ratio": "9/16"
+  },
+  {
+   "id": "texas-ribs-uniforme",
+   "kind": "image",
+   "src": "/assets/projects/texas-ribs-uniforme.webp",
+   "client": "Texas Ribs",
+   "title": "Uniforme Rib Masters",
+   "ratio": "5/4"
+  },
+  {
+   "id": "ziralago-temporada",
+   "kind": "video",
+   "src": "/assets/projects/ziralago-temporada.mp4",
+   "poster": "/assets/projects/ziralago-temporada.webp",
+   "client": "Cabañas ZiraLago",
+   "title": "Reel de temporada",
+   "ratio": "9/16"
+  },
+  {
+   "id": "inmobiliario-recorrido",
+   "kind": "video",
+   "src": "/assets/work/inmobiliario-recorrido.mp4",
+   "poster": "/assets/work/inmobiliario-recorrido.webp",
+   "client": "Inmobiliario",
+   "title": "Recorrido con dron e interiores",
+   "ratio": "16/9"
+  },
+  {
+   "id": "expo-iluminacion-anuncio",
+   "kind": "video",
+   "src": "/assets/projects/expo-iluminacion-anuncio.mp4",
+   "poster": "/assets/projects/expo-iluminacion-anuncio.webp",
+   "client": "Expo Eléctrica",
+   "title": "Anuncio Expo Eléctrica Iluminación",
+   "ratio": "9/16"
+  },
+  {
+   "id": "expo-electrica-invitacion",
+   "kind": "video",
+   "src": "/assets/projects/expo-electrica-invitacion.mp4",
+   "poster": "/assets/projects/expo-electrica-invitacion.webp",
+   "client": "Expo Eléctrica",
+   "title": "Invitación con expositor",
+   "ratio": "9/16"
+  },
+  {
+   "id": "expo-iluminacion-post",
+   "kind": "image",
+   "src": "/assets/projects/expo-iluminacion-post.webp",
+   "client": "Expo Eléctrica",
+   "title": "Pieza de pre registro",
+   "ratio": "1/1"
+  }
+ ],
+ "hero": {
+  "peakA": [
+   "/assets/hero/showreel-a.mp4",
+   "/assets/hero/cycle-flameado.mp4",
+   "/assets/hero/cycle-color.mp4"
+  ],
+  "peakB": [
+   "/assets/hero/showreel-b.mp4",
+   "/assets/hero/cycle-trompo.mp4",
+   "/assets/hero/cycle-barba.mp4"
+  ]
+ },
+ "strip": [
+  "amelie-rubios",
+  "rest-flameado",
+  "konet-fade",
+  "hair-magic-alisado",
+  "rest-trompo",
+  "spa-terapeutico",
+  "amelie-cambio-look",
+  "texas-ribs-antojo",
+  "clinipod-personaje",
+  "rest-sushi",
+  "konet-afeitado",
+  "amelie-admirada"
+ ],
+ "sectors": [
+  {
+   "id": "restaurantes",
+   "name": "Restaurantes",
+   "line": "Comida que se antoja desde la pantalla.",
+   "items": [
+    "rest-flameado",
+    "rest-trompo",
+    "rest-sushi",
+    "texas-ribs-antojo",
+    "rest-atun",
+    "rest-wok",
+    "rest-tostada",
+    "texas-ribs-reserva",
+    "rest-costillas",
+    "rest-corte",
+    "rest-plato",
+    "rest-flameado-2"
+   ]
+  },
+  {
+   "id": "estetica",
+   "name": "Estética y belleza",
+   "line": "Color, tratamientos y resultados que se ven en un reel.",
+   "items": [
+    "amelie-rubios",
+    "amelie-admirada",
+    "hair-magic-alisado",
+    "amelie-cambio-look",
+    "amelie-correccion",
+    "hair-magic-buen-fin",
+    "amelie-reset",
+    "amelie-quemado",
+    "coloracion-transformacion",
+    "hair-magic-hidratacion",
+    "amelie-diagnostico",
+    "amelie-napoles"
+   ]
+  },
+  {
+   "id": "barberias",
+   "name": "Barberías",
+   "line": "El servicio, el lugar y la experiencia en cada corte.",
+   "items": [
+    "konet-fade",
+    "konet-afeitado",
+    "amelie-blanch-reel",
+    "konet-barba",
+    "konet-hidratacion"
+   ]
+  },
+  {
+   "id": "spa",
+   "name": "Spa",
+   "line": "Contenido que transmite calma y vende la cita.",
+   "items": [
+    "spa-terapeutico",
+    "spa-espalda",
+    "spa-facial"
+   ]
+  },
+  {
+   "id": "podologia",
+   "name": "Podología",
+   "line": "Servicios clínicos explicados sin miedo.",
+   "items": [
+    "clinipod-personaje",
+    "clinipod-cuidado",
+    "clinipod-clinica",
+    "podologia-fresa"
+   ]
+  },
+  {
+   "id": "hospedaje",
+   "name": "Hospedaje e inmobiliario",
+   "line": "Espacios que se recorren antes de visitarlos.",
+   "items": [
+    "inmobiliario-recorrido",
+    "ziralago-temporada"
+   ]
+  },
+  {
+   "id": "b2b",
+   "name": "Eventos y B2B",
+   "line": "Expos, industria y campañas para empresas.",
+   "items": [
+    "expo-iluminacion-anuncio",
+    "expo-electrica-invitacion",
+    "expo-iluminacion-post"
+   ]
+  }
+ ],
+ "wall": [
+  "amelie-rubios",
+  "rest-flameado",
+  "konet-fade",
+  "clinipod-personaje",
+  "hair-magic-buen-fin",
+  "texas-ribs-antojo",
+  "amelie-admirada",
+  "spa-terapeutico",
+  "expo-iluminacion-anuncio",
+  "rest-sushi",
+  "amelie-blanch-reel",
+  "konet-afeitado",
+  "texas-ribs-uniforme",
+  "amelie-correccion",
+  "rest-trompo",
+  "ziralago-temporada",
+  "hair-magic-alisado",
+  "clinipod-cuidado",
+  "amelie-cambio-look",
+  "expo-electrica-invitacion",
+  "rest-atun",
+  "konet-barba",
+  "spa-espalda",
+  "coloracion-transformacion"
+ ],
+ "beforeAfter": {
+  "client": "House Amelie Blanch",
+  "items": [
+   {
+    "id": "amelie-ad-2",
+    "label": "Corrección de color",
+    "before": "/assets/work/amelie-ad-2-antes.webp",
+    "after": "/assets/work/amelie-ad-2-despues.webp"
+   },
+   {
+    "id": "amelie-ad-1",
+    "label": "Cambio de tono",
+    "before": "/assets/work/amelie-ad-1-antes.webp",
+    "after": "/assets/work/amelie-ad-1-despues.webp"
+   },
+   {
+    "id": "amelie-ad-3",
+    "label": "Iluminación y ondas",
+    "before": "/assets/work/amelie-ad-3-antes.webp",
+    "after": "/assets/work/amelie-ad-3-despues.webp"
+   }
+  ]
+ },
+ "film": [
+  "inmobiliario-recorrido"
+ ],
+ "services": [
+  {
+   "name": "Estrategia",
+   "line": "Definimos qué comunicar, a quién y cómo convertir atención en oportunidades.",
+   "includes": "Estrategia de marketing, estrategia de redes, mensajes clave y embudo.",
+   "media": "amelie-napoles"
+  },
+  {
+   "name": "Contenido",
+   "line": "Conceptualización, producción, fotografía, video, reels, diseño y edición.",
+   "includes": "Fotografía de producto, reels, anuncios en video, diseño gráfico y edición.",
+   "media": "rest-flameado"
+  },
+  {
+   "name": "Publicidad",
+   "line": "Diseñamos, lanzamos y optimizamos campañas enfocadas en resultados.",
+   "includes": "Meta Ads para mensajes, leads y ventas, pruebas creativas y optimización.",
+   "media": "hair-magic-buen-fin"
+  },
+  {
+   "name": "Redes sociales",
+   "line": "Planificación, contenido, publicación, seguimiento y estrategia.",
+   "includes": "Calendario editorial, publicación, comunidad y seguimiento mensual.",
+   "media": "amelie-rubios"
+  },
+  {
+   "name": "Branding",
+   "line": "Identidad, dirección visual y comunicación de marca.",
+   "includes": "Identidad visual, dirección de arte, tono de voz y lineamientos.",
+   "media": "texas-ribs-uniforme"
+  },
+  {
+   "name": "Análisis",
+   "line": "Revisamos métricas, anuncios y contenido para entender qué funciona.",
+   "includes": "Reportes de resultados, lectura de métricas y recomendaciones de ajuste.",
+   "media": "@metrics"
+  }
+ ],
+ "process": [
+  {
+   "n": "01",
+   "title": "Entendemos tu negocio",
+   "text": "Qué vendes, a quién, cuánto vale un cliente y dónde se está perdiendo la venta hoy.",
+   "media": "amelie-napoles"
+  },
+  {
+   "n": "02",
+   "title": "Diseñamos la estrategia",
+   "text": "Mensajes, formatos y canales. Antes de grabar un segundo, sabemos qué tiene que lograr cada pieza.",
+   "media": "@plan"
+  },
+  {
+   "n": "03",
+   "title": "Creamos el contenido",
+   "text": "Producción, fotografía, video y diseño pensados para detener el scroll y explicar por qué tú.",
+   "media": "rest-flameado-2"
+  },
+  {
+   "n": "04",
+   "title": "Lanzamos campañas",
+   "text": "Anuncios con objetivo claro: mensajes, leads o ventas. Presupuesto puesto donde responde.",
+   "media": "hair-magic-buen-fin"
+  },
+  {
+   "n": "05",
+   "title": "Medimos y optimizamos",
+   "text": "Leemos los números, cortamos lo que no funciona y escalamos lo que sí.",
+   "media": "@metrics"
+  }
+ ],
+ "bts": [
+  "rest-wok",
+  "rest-trompo",
+  "podologia-fresa",
+  "rest-tostada",
+  "rest-corte",
+  "rest-flameado-2",
+  "rest-plato",
+  "rest-atun",
+  "rest-costillas"
+ ],
+ "case": {
+  "client": "Barbería",
+  "industry": "Campañas de Meta Ads para mensajes",
+  "period": "Últimos 30 días, del 31 de octubre al 29 de noviembre de 2026",
+  "metrics": [
+   {
+    "value": 463,
+    "prefix": "",
+    "decimals": 0,
+    "label": "Conversaciones iniciadas en una sola campaña"
+   },
+   {
+    "value": 3.49,
+    "prefix": "$",
+    "decimals": 2,
+    "label": "Costo por conversación"
+   },
+   {
+    "value": 630,
+    "prefix": "",
+    "decimals": 0,
+    "label": "Conversaciones entre las dos campañas activas"
+   }
+  ],
+  "note": "Datos tomados de Ads Manager."
+ },
+ "products": [
+  "texas-ribs-antojo",
+  "texas-ribs-reserva",
+  "rest-costillas",
+  "texas-ribs-uniforme",
+  "rest-sushi"
+ ],
+ "manifesto": [
+  "No somos una fábrica de publicaciones.",
+  "Cada pieza tiene una razón.",
+  "Creamos, lanzamos, medimos y ajustamos.",
+  "Porque una estrategia que no genera resultados es solamente ruido."
+ ],
+ "band": [
+  "Estrategia",
+  "Contenido",
+  "Publicidad",
+  "Resultados"
+ ]
+}

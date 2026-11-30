@@ -1,63 +1,72 @@
 # DAAN Agency · sitio web
 
-Next.js 15 (App Router) · React 19 · Tailwind CSS 4 · Framer Motion 12. Tipografía Archivo variable auto-hospedada.
+Next.js 15 (App Router) · React 19 · Tailwind CSS 4. Fuente Archivo variable auto-hospedada.
+El movimiento corre con un solo script ligero (`lib/interactions.js`, sin dependencias) para mantener 60 fps con decenas de videos.
 
 ## Arrancar
 
 ```bash
 npm install
-cp .env.example .env.local      # pon tu dominio real en NEXT_PUBLIC_SITE_URL
-npm run dev                     # http://localhost:3000
-npm run build && npm start      # producción
+npm run dev          # http://localhost:3000
+npm run build        # producción (Vercel lo hace solo)
+npm run preview      # genera una versión estática en /out
 ```
 
-Despliegue recomendado: Vercel (detecta Next.js solo). Define `NEXT_PUBLIC_SITE_URL` en las variables del proyecto.
+En Vercel define `NEXT_PUBLIC_SITE_URL=https://tu-dominio.com`.
 
-## Cómo funciona el material pendiente
+## Dónde se edita todo
 
-Todo elemento con `pending: true` en `/data`:
-- **en desarrollo** se ve como un marcador rayado con la ruta exacta del archivo que falta;
-- **en producción** se oculta. Si una sección queda sin piezas, la sección entera desaparece.
+**Todo el contenido vive en un solo archivo: `data/content.json`.**
 
-Para revisar los marcadores en producción: `NEXT_PUBLIC_SHOW_PENDING=1`.
-
-Para activar una pieza: sube el archivo a la ruta indicada y borra `pending: true`.
-
-## Qué archivo va en cada lugar
-
-| Sección | Carpeta | Archivos | Formato |
-|---|---|---|---|
-| Hero (los dos picos) | `public/assets/hero/` | `showreel-a.mp4` + `.webp`, `showreel-b.mp4` + `.webp` | Clips de 6–10 s, horizontales, sin audio, ≤ 3 MB |
-| Servicios | `public/assets/services/` | `estrategia.webp`, `contenido.mp4/.webp`, `publicidad.webp`, `redes.mp4/.webp`, `branding.webp`, `analisis.webp` | 4:5 vertical |
-| Trabajo | `public/assets/projects/` | uno por pieza (ver `data/projects.ts`) | Video + poster, o imagen |
-| Proceso | `public/assets/process/` | `01-negocio` … `05-optimizacion` (.mp4 + .webp) | 4:5, 5–8 s |
-| Detrás de cámaras | `public/assets/bts/` | `bts-01` … `bts-09` | Mezcla 9:16 y 16:10 |
-| Casos | `public/assets/cases/<cliente>/` | piezas + capturas de resultados | Libre |
-| Producto | `public/assets/products/` | `producto-01` … `producto-06` (.mp4 + .webp) | 9:16 |
-| Logos de clientes | `public/assets/clients/` | logo claro sobre transparente | WebP/PNG/SVG |
-
-### Especificación de video
-- MP4 H.264, sin pista de audio, `faststart`. Ejemplo:
-  `ffmpeg -i in.mov -an -vf "scale=-2:1080" -c:v libx264 -crf 26 -preset slow -movflags +faststart out.mp4`
-- Poster: primer cuadro en WebP, misma proporción, ~80–150 KB.
-  `ffmpeg -i out.mp4 -frames:v 1 -q:v 80 out.webp`
-- Los videos no se descargan hasta que están cerca de la pantalla, se pausan al salir y con *reduced motion* solo se ve el poster.
-
-## Editar contenido
-
-| Qué | Archivo |
+| Qué | Dónde |
 |---|---|
-| WhatsApp, Instagram, correo, SEO | `data/site.ts` |
+| Biblioteca de piezas (cada video o imagen, su cliente y título) | `library` |
+| Clips que rotan en los dos picos del hero | `hero.peakA`, `hero.peakB` |
+| Tira de reels bajo el hero | `strip` |
+| Pestañas por giro y sus piezas | `sectors` |
+| Muro de reels en movimiento | `wall` |
+| Antes y después | `beforeAfter` |
+| Video horizontal que crece con el scroll | `film` |
+| Servicios y su video | `services` (`@metrics` = gráfico de métricas) |
+| Proceso | `process` (`@plan` = gráfico del plan) |
+| Detrás de cámaras | `bts` |
+| Caso con métricas reales | `case` |
+| Producto | `products` |
+| Manifiesto y franja tipográfica | `manifesto`, `band` |
+| WhatsApp, Instagram, correo, menú | `data/site.ts` |
 | Logos del marquee | `data/clients.ts` |
-| Servicios | `data/services.ts` |
-| Portafolio | `data/projects.ts` |
-| Proceso | `data/process.ts` |
-| Detrás de cámaras | `data/bts.ts` |
-| Casos y métricas | `data/cases.ts` |
-| Contenido de producto | `data/products.ts` |
-| Manifiesto “Por qué DAAN” | `data/manifesto.ts` |
+
+Las secciones usan el `id` de la biblioteca. Si escribes un id que no existe, el build falla con el nombre exacto, así nunca se publica un hueco.
+
+## Agregar un video nuevo
+
+1. Codifícalo ligero (vertical, 540 px, sin audio, máximo ~14 s):
+   ```bash
+   ffmpeg -i entrada.mov -an -t 14 -vf "scale=540:-2,fps=30,format=yuv420p" \
+     -c:v libx264 -crf 28 -maxrate 1100k -bufsize 2200k -movflags +faststart public/assets/work/mi-pieza.mp4
+   ffmpeg -ss 3 -i entrada.mov -frames:v 1 -vf scale=540:-2 -q:v 72 public/assets/work/mi-pieza.webp
+   ```
+2. Agrégalo a `library` en `data/content.json`:
+   ```json
+   {"id": "mi-pieza", "kind": "video", "src": "/assets/work/mi-pieza.mp4", "poster": "/assets/work/mi-pieza.webp", "client": "Cliente", "title": "Qué es", "ratio": "9/16"}
+   ```
+3. Pon `"mi-pieza"` en la sección donde quieras que aparezca (`sectors`, `wall`, `strip`…).
+
+Horizontal: usa `"ratio": "16/9"`. Imagen: `"kind": "image"` sin `poster`.
+
+## Carpetas de material
+
+| Carpeta | Qué hay |
+|---|---|
+| `public/assets/work/` | Material nuevo (noviembre 2026) y antes/después |
+| `public/assets/projects/` | Primer lote de portafolio |
+| `public/assets/hero/` | Clips recortados para los picos del hero |
+| `public/assets/clients/` | Logos en versión perla sobre transparente |
+| `public/assets/logos/` | Logo y monograma DAAN |
 
 ## Componentes
 
-`components/`: Header, Hero, ClientsMarquee, Services, WorkGrid, Process, BehindScenes, CaseStudies, ProductBrands, WhyDaan, CTA, Footer, MobileWhatsApp.
-`components/ui/`: LazyVideo, MediaFrame, Placeholder, Reveal, Icons.
+`components/`: Header, Hero, ReelStrip, ClientsMarquee, Band, Sectors, Services, WorkGrid, BeforeAfter, Film, Process, BehindScenes, CaseStudies, ProductBrands, WhyDaan, CTA, Footer, Visual, Interactions.
+`components/ui/`: Media (video lazy + tarjeta), Lines (titular con máscara), Icons.
+
+Los videos no descargan nada hasta acercarse a la pantalla, solo se reproducen mientras se ven y con *reduced motion* se muestran como imagen fija.

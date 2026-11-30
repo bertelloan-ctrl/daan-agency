@@ -1,5 +1,3 @@
-import type { Media, Pendable } from "@/lib/types";
-
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
 
 export const site = {
@@ -23,19 +21,3 @@ export const site = {
     { label: "Contacto", href: "#contacto" },
   ],
 };
-
-/** Los dos “picos” del monograma en el hero. Cada uno es una ventana a un clip del showreel. */
-export const heroMedia: Array<Media & Pendable> = [
-  {
-    kind: "video",
-    src: "/assets/hero/showreel-a.mp4",
-    poster: "/assets/hero/showreel-a.webp",
-    alt: "Escapada en Cabañas ZiraLago, Zirahuén",
-  },
-  {
-    kind: "video",
-    src: "/assets/hero/showreel-b.mp4",
-    poster: "/assets/hero/showreel-b.webp",
-    alt: "Costillas Texas Ribs en cámara lenta",
-  },
-];

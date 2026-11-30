@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { site } from "@/data/site";
-import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 // Archivo variable (peso 100–900, ancho 62–125%), auto-hospedada: sin peticiones a Google Fonts.
@@ -55,11 +54,11 @@ const jsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es-MX" className={archivo.variable}>
-      <body className="font-sans">
-        <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-pearl focus:px-4 focus:py-2 focus:text-ink">
+      <body>
+        <a href="#contenido" className="skip">
           Saltar al contenido
         </a>
-        <Providers>{children}</Providers>
+        {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>
