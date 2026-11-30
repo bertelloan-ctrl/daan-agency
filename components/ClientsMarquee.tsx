@@ -1,5 +1,6 @@
 import { clients, type Client } from "@/data/clients";
 import { Lines } from "./ui/Lines";
+import { content } from "@/lib/content";
 
 function Row({ items, reverse, duration }: { items: Client[]; reverse?: boolean; duration: number }) {
   return (
@@ -22,18 +23,13 @@ export function ClientsMarquee() {
     <section id="marcas" className="brands" aria-labelledby="marcas-title">
       <div className="wrap shead">
         <Lines id="marcas-title" lines={["Trabajamos con marcas", "que quieren crecer."]} className="md" />
-        <p className="muted">Restaurantes, salones, clínicas, hospedaje, industria y producto. Cada logo es un cliente real.</p>
+        <div className="stat" data-reveal="">
+          <b className="display" data-count={content.clientsStat.value} data-prefix={content.clientsStat.prefix} data-decimals={0}>{content.clientsStat.prefix}{content.clientsStat.value}</b>
+          <span>{content.clientsStat.label}. Restaurantes, salones, clínicas, hospedaje, industria y producto.</span>
+        </div>
       </div>
       <Row items={clients.slice(0, half)} duration={55} />
       <Row items={clients.slice(half)} duration={65} reverse />
-      <ul className="wall wrap" aria-label="Todas las marcas" data-stagger="">
-        {clients.map((c, i) => (
-          <li key={c.name} className="lw" style={{ ["--i" as string]: i }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={c.logo} alt={c.name} loading="lazy" style={{ height: `calc(var(--wh) * ${c.scale ?? 1})` }} />
-          </li>
-        ))}
-      </ul>
     </section>
   );
 }

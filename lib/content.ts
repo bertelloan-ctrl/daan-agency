@@ -29,6 +29,7 @@ type Content = {
   products: string[];
   manifesto: string[];
   band: string[];
+  clientsStat: { value: number; prefix: string; label: string };
 };
 
 export const content = raw as Content;

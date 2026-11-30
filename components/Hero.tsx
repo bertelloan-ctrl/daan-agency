@@ -1,6 +1,6 @@
 import { site } from "@/data/site";
 import { content } from "@/lib/content";
-import { WhatsAppIcon } from "./ui/Icons";
+import { WhatsAppIcon, PeakGlyph } from "./ui/Icons";
 
 /** Los dos picos del monograma se dibujan y se vuelven ventanas que rotan entre clips de distintos giros. */
 function Peak({ srcs, cls }: { srcs: string[]; cls: string }) {
@@ -35,11 +35,12 @@ export function Hero() {
           <h1 id="hero-title" className="display xl load">
             {lines.map((l, i) => <span key={l} className="ln" style={{ ["--k" as string]: i }}><span>{l}</span></span>)}
           </h1>
-          <p className="lede fade">Estrategia, contenido y publicidad para negocios que ya están vendiendo y quieren crecer.</p>
+          <p className="lede fade">Estrategia, contenido, publicidad y páginas web para negocios que ya están vendiendo y quieren crecer.</p>
           <div className="ctas fade">
             <a className="btn solid" href={site.whatsapp.href} target="_blank" rel="noopener" data-magnetic=""><WhatsAppIcon /> Hablemos de tu negocio</a>
             <a className="btn ghost" href="#trabajo" data-magnetic="">Ver nuestro trabajo</a>
           </div>
+          <p className="proof fade"><PeakGlyph className="proof-g" /><span><b>{content.clientsStat.prefix}{content.clientsStat.value} clientes</b> ya pautan con nosotros</span></p>
         </div>
       </div>
     </section>

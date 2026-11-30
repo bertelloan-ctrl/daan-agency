@@ -5,7 +5,7 @@ export const site = {
   url: siteUrl,
   title: "DAAN Agency | Marketing, Contenido y Publicidad",
   description:
-    "Estrategia, contenido y publicidad para marcas y negocios que quieren crecer. Creamos campañas, contenido y experiencias digitales enfocadas en resultados.",
+    "Estrategia, contenido, publicidad y páginas web para marcas y negocios que quieren crecer. Creamos campañas, contenido y sitios enfocados en resultados.",
   whatsapp: {
     display: "+52 55 2519 5417",
     href: "https://wa.me/message/OSTLZT6JUHHZO1",
