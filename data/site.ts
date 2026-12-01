@@ -27,10 +27,10 @@ export const site = {
   /** Agrega el correo cuando exista y aparecerá en contacto y footer. */
   email: "",
   nav: [
-    { label: "Trabajo", href: "#trabajo" },
-    { label: "Servicios", href: "#servicios" },
-    { label: "Proceso", href: "#proceso" },
-    { label: "Marcas", href: "#marcas" },
-    { label: "Contacto", href: "#contacto" },
+    { label: "Trabajo", href: "/#trabajo" },
+    { label: "Servicios", href: "/#servicios" },
+    { label: "Proceso", href: "/#proceso" },
+    { label: "Marcas", href: "/#marcas" },
+    { label: "Contacto", href: "/#contacto" },
   ],
 };

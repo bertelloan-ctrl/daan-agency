@@ -404,6 +404,42 @@ footer nav a:hover, .fr a:hover { color: var(--pearl); }
 .mwa.show { opacity: 1; transform: none; pointer-events: auto; }
 @media (min-width: 1024px) { .mwa { display: none; } }
 
+/* ---------- Páginas de servicios y giros ---------- */
+.seo-page { padding-top: calc(var(--hh) + env(safe-area-inset-top, 0px)); }
+.seo-hero { padding-block: clamp(2.5rem, 7vw, 6rem) clamp(2rem, 5vw, 4rem); }
+.crumbs { display: flex; flex-wrap: wrap; gap: .5rem; font-size: .85rem; color: var(--silver); margin-bottom: 1.75rem; }
+.crumbs > * + *::before { content: "/"; margin-right: .5rem; opacity: .5; }
+.crumbs a:hover { color: var(--pearl); }
+.seo-hero h1 { max-width: 16ch; }
+.seo-intro { margin-top: 1.75rem; max-width: 42rem; }
+.seo-intro p, .seo-prose p { font-size: clamp(1.05rem, 1.35vw, 1.25rem); line-height: 1.6; color: rgba(235, 232, 227, .82); margin: 0 0 1rem; }
+.seo-sec { padding-block: clamp(2.5rem, 6vw, 5rem); border-top: 1px solid rgba(235, 232, 227, .1); }
+.seo-h2 { margin-bottom: 2rem; max-width: 22ch; }
+.seo-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; max-width: 52rem; }
+.seo-list li { padding: 1rem 0 1rem 2.25rem; border-bottom: 1px solid rgba(235, 232, 227, .1); position: relative; font-size: 1.08rem; line-height: 1.5; }
+.seo-list li::before { content: ""; position: absolute; left: 0; top: 1.55rem; width: 1.2rem; height: 2px; background: var(--metal); }
+.seo-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; background: rgba(235, 232, 227, .1); border: 1px solid rgba(235, 232, 227, .1); }
+@media (min-width: 900px) { .seo-steps { grid-template-columns: repeat(5, 1fr); } }
+.seo-steps li { background: var(--ink); padding: 1.5rem; }
+.seo-steps span { display: block; font-size: 2.5rem; color: rgba(235, 232, 227, .2); }
+.seo-steps h3 { margin: .5rem 0; font-size: 1.15rem; }
+.seo-steps p { margin: 0; color: var(--silver); line-height: 1.5; font-size: .95rem; }
+.seo-chips, .seo-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.seo-chips li { padding: .6rem 1.1rem; border: 1px solid rgba(235, 232, 227, .2); border-radius: 999px; }
+.seo-links a { display: inline-flex; align-items: center; height: 2.75rem; padding-inline: 1.15rem; border-radius: 999px; border: 1px solid rgba(235, 232, 227, .2); transition: .4s; }
+.seo-links a:hover { background: var(--pearl); color: var(--ink); border-color: var(--pearl); }
+.seo-web { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 900px) { .seo-web { grid-template-columns: 1fr 1fr; } }
+.seo-web-box { position: relative; aspect-ratio: 4/5; max-height: 70svh; }
+.case-note { margin: 0; font-size: .9rem; }
+.ulink { color: var(--pearl); text-decoration: underline; text-underline-offset: 3px; }
+.flinks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(235, 232, 227, .08); }
+@media (min-width: 768px) { .flinks { grid-template-columns: repeat(3, 1fr); } }
+.flinks nav { display: flex; flex-direction: column; gap: .5rem; font-size: .9rem; }
+.flinks p { margin: 0 0 .25rem; color: rgba(235, 232, 227, .4); }
+.flinks a { color: rgba(235, 232, 227, .7); }
+.flinks a:hover { color: var(--pearl); }
+
 /* ---------- Cursor (solo con mouse) ---------- */
 .cursor { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; display: none; }
 .has-cursor .cursor { display: block; }

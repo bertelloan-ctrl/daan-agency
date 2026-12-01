@@ -7,7 +7,7 @@ export function Header() {
       <div className="progress" aria-hidden="true"><i data-progress="" /></div>
       <header id="hdr">
         <div className="wrap hrow">
-          <a href="#contenido" className="brand" aria-label="DAAN Agency, inicio">
+          <a href="/" className="brand" aria-label="DAAN Agency, inicio">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/assets/logos/daan-monogram.webp" alt="" width={70} height={29} />
             <span className="wordmark">DAAN</span>

@@ -28,7 +28,7 @@ export function CaseStudies() {
             ))}
           </dl>
           <footer className="case-f">
-            <p className="muted">{c.note}</p>
+            <p className="muted">{c.note} <a className="ulink" href="/resultados">Ver resultados</a></p>
             <a className="btn solid" href={site.whatsapp.href} target="_blank" rel="noopener" data-magnetic=""><WhatsAppIcon /> Quiero resultados así</a>
           </footer>
         </article>
