@@ -7,6 +7,8 @@ export type Piece = {
   poster?: string;
   client: string;
   title: string;
+  /** Texto alternativo descriptivo para buscadores y lectores de pantalla */
+  alt: string;
   /** Proporción CSS, por ejemplo "9/16", "16/9", "1/1" */
   ratio: string;
 };

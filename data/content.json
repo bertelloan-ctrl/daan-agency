@@ -7,7 +7,8 @@
    "poster": "/assets/work/amelie-admirada.webp",
    "client": "House Amelie Blanch",
    "title": "Reel de color",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de color de cabello para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-quemado",
@@ -16,7 +17,8 @@
    "poster": "/assets/work/amelie-quemado.webp",
    "client": "House Amelie Blanch",
    "title": "Reel de tratamiento",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de tratamiento capilar para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-reset",
@@ -25,7 +27,8 @@
    "poster": "/assets/work/amelie-reset.webp",
    "client": "House Amelie Blanch",
    "title": "Reset de color",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de reset de color para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-cambio-look",
@@ -34,7 +37,8 @@
    "poster": "/assets/work/amelie-cambio-look.webp",
    "client": "House Amelie Blanch",
    "title": "Cambio de look",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de cambio de look para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-napoles",
@@ -43,7 +47,8 @@
    "poster": "/assets/work/amelie-napoles.webp",
    "client": "House Amelie Blanch",
    "title": "Reel del salón",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel del salón House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-correccion",
@@ -52,7 +57,8 @@
    "poster": "/assets/work/amelie-correccion.webp",
    "client": "House Amelie Blanch",
    "title": "Corrección de color",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de corrección de color para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-rubios",
@@ -61,7 +67,8 @@
    "poster": "/assets/work/amelie-rubios.webp",
    "client": "House Amelie Blanch",
    "title": "Reel de rubios",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de rubios para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-diagnostico",
@@ -70,7 +77,8 @@
    "poster": "/assets/work/amelie-diagnostico.webp",
    "client": "House Amelie Blanch",
    "title": "Diagnóstico de color",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Video de diagnóstico de color para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "amelie-blanch-reel",
@@ -79,7 +87,8 @@
    "poster": "/assets/projects/amelie-blanch-reel.webp",
    "client": "House Amelie Blanch",
    "title": "Reel de barbería",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de barbería para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "coloracion-transformacion",
@@ -88,7 +97,8 @@
    "poster": "/assets/projects/coloracion-transformacion.webp",
    "client": "House Amelie Blanch",
    "title": "Transformación de color",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Video de transformación de color para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "hair-magic-alisado",
@@ -97,7 +107,8 @@
    "poster": "/assets/work/hair-magic-alisado.webp",
    "client": "Hair Magic",
    "title": "Promo de alisado",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio de promoción de alisado para Hair Magic, salón de belleza"
   },
   {
    "id": "hair-magic-buen-fin",
@@ -106,7 +117,8 @@
    "poster": "/assets/work/hair-magic-buen-fin.webp",
    "client": "Hair Magic",
    "title": "Campaña Buen Fin",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio de campaña Buen Fin para Hair Magic, salón de belleza"
   },
   {
    "id": "hair-magic-hidratacion",
@@ -115,7 +127,8 @@
    "poster": "/assets/work/hair-magic-hidratacion.webp",
    "client": "Hair Magic",
    "title": "Promo de hidratación",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio de promoción de hidratación capilar para Hair Magic, salón de belleza"
   },
   {
    "id": "konet-barba",
@@ -124,7 +137,8 @@
    "poster": "/assets/projects/konet-barba.webp",
    "client": "Kónet Barber Shop",
    "title": "Arreglo de barba",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de arreglo de barba para Kónet Barber Shop"
   },
   {
    "id": "konet-afeitado",
@@ -133,7 +147,8 @@
    "poster": "/assets/work/konet-afeitado.webp",
    "client": "Kónet Barber Shop",
    "title": "Afeitado clásico",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de afeitado clásico con navaja para Kónet Barber Shop"
   },
   {
    "id": "konet-fade",
@@ -142,7 +157,8 @@
    "poster": "/assets/work/konet-fade.webp",
    "client": "Kónet Barber Shop",
    "title": "Corte y barba",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de corte y barba para Kónet Barber Shop"
   },
   {
    "id": "konet-hidratacion",
@@ -151,7 +167,8 @@
    "poster": "/assets/work/konet-hidratacion.webp",
    "client": "Kónet Barber Shop",
    "title": "Hidratación facial",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de hidratación facial para Kónet Barber Shop"
   },
   {
    "id": "spa-terapeutico",
@@ -160,7 +177,8 @@
    "poster": "/assets/work/spa-terapeutico.webp",
    "client": "House Amelie Blanch",
    "title": "Masaje terapéutico",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de masaje terapéutico para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "spa-espalda",
@@ -169,7 +187,8 @@
    "poster": "/assets/work/spa-espalda.webp",
    "client": "House Amelie Blanch",
    "title": "Masaje de espalda",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de masaje de espalda para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "spa-facial",
@@ -178,7 +197,8 @@
    "poster": "/assets/work/spa-facial.webp",
    "client": "House Amelie Blanch",
    "title": "Facial",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de tratamiento facial para House Amelie Blanch, salón y barbería en la colonia Nápoles, CDMX"
   },
   {
    "id": "clinipod-personaje",
@@ -187,7 +207,8 @@
    "poster": "/assets/projects/clinipod-personaje.webp",
    "client": "Clinipod",
    "title": "Anuncio con personaje",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio con personaje animado para Clinipod, clínica de podología"
   },
   {
    "id": "clinipod-cuidado",
@@ -196,7 +217,8 @@
    "poster": "/assets/projects/clinipod-cuidado.webp",
    "client": "Clinipod",
    "title": "Reel de servicio",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de servicio de podología para Clinipod"
   },
   {
    "id": "clinipod-clinica",
@@ -205,7 +227,8 @@
    "poster": "/assets/projects/clinipod-clinica.webp",
    "client": "Clinipod",
    "title": "Video en clínica",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Video grabado en la clínica de podología Clinipod"
   },
   {
    "id": "podologia-fresa",
@@ -214,7 +237,8 @@
    "poster": "/assets/work/podologia-fresa.webp",
    "client": "Podología",
    "title": "Grabación de servicio",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de servicio de podología para contenido de redes"
   },
   {
    "id": "rest-flameado",
@@ -223,7 +247,8 @@
    "poster": "/assets/work/rest-flameado.webp",
    "client": "Restaurante",
    "title": "Sushi flameado",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de sushi flameado para contenido de restaurante"
   },
   {
    "id": "rest-flameado-2",
@@ -232,7 +257,8 @@
    "poster": "/assets/work/rest-flameado-2.webp",
    "client": "Restaurante",
    "title": "Flameado",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de platillo flameado en cocina de restaurante"
   },
   {
    "id": "rest-trompo",
@@ -241,7 +267,8 @@
    "poster": "/assets/work/rest-trompo.webp",
    "client": "Restaurante",
    "title": "Al carbón",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de carne al carbón para contenido de restaurante"
   },
   {
    "id": "rest-sushi",
@@ -250,7 +277,8 @@
    "poster": "/assets/work/rest-sushi.webp",
    "client": "Restaurante",
    "title": "Sushi",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de rollo de sushi emplatado para restaurante"
   },
   {
    "id": "rest-atun",
@@ -259,7 +287,8 @@
    "poster": "/assets/work/rest-atun.webp",
    "client": "Restaurante",
    "title": "Atún sellado",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de atún sellado para contenido de restaurante"
   },
   {
    "id": "rest-wok",
@@ -268,7 +297,8 @@
    "poster": "/assets/work/rest-wok.webp",
    "client": "Restaurante",
    "title": "Wok",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de cocina al wok en restaurante"
   },
   {
    "id": "rest-tostada",
@@ -277,7 +307,8 @@
    "poster": "/assets/work/rest-tostada.webp",
    "client": "Restaurante",
    "title": "Tostada",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de tostada de mariscos para restaurante"
   },
   {
    "id": "rest-corte",
@@ -286,7 +317,8 @@
    "poster": "/assets/work/rest-corte.webp",
    "client": "Restaurante",
    "title": "Corte a la parrilla",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de corte de carne a la parrilla para restaurante"
   },
   {
    "id": "rest-plato",
@@ -295,7 +327,8 @@
    "poster": "/assets/work/rest-plato.webp",
    "client": "Restaurante",
    "title": "Emplatado",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de emplatado en cocina de restaurante"
   },
   {
    "id": "rest-costillas",
@@ -304,7 +337,8 @@
    "poster": "/assets/work/rest-costillas.webp",
    "client": "Restaurante",
    "title": "Costillas",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Grabación de costillas y cerveza para contenido de restaurante"
   },
   {
    "id": "texas-ribs-antojo",
@@ -313,7 +347,8 @@
    "poster": "/assets/projects/texas-ribs-antojo.webp",
    "client": "Texas Ribs",
    "title": "Anuncio de producto",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio de costillas para Texas Ribs, restaurante"
   },
   {
    "id": "texas-ribs-reserva",
@@ -322,7 +357,8 @@
    "poster": "/assets/projects/texas-ribs-reserva.webp",
    "client": "Texas Ribs",
    "title": "Anuncio de promoción",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio de promoción por reservación para Texas Ribs"
   },
   {
    "id": "texas-ribs-uniforme",
@@ -330,7 +366,8 @@
    "src": "/assets/projects/texas-ribs-uniforme.webp",
    "client": "Texas Ribs",
    "title": "Uniforme Rib Masters",
-   "ratio": "5/4"
+   "ratio": "5/4",
+   "alt": "Propuesta de uniforme Rib Masters para Texas Ribs"
   },
   {
    "id": "ziralago-temporada",
@@ -339,7 +376,8 @@
    "poster": "/assets/projects/ziralago-temporada.webp",
    "client": "Cabañas ZiraLago",
    "title": "Reel de temporada",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Reel de temporada para Cabañas ZiraLago en Zirahuén, Michoacán"
   },
   {
    "id": "inmobiliario-recorrido",
@@ -348,7 +386,8 @@
    "poster": "/assets/work/inmobiliario-recorrido.webp",
    "client": "Inmobiliario",
    "title": "Recorrido con dron e interiores",
-   "ratio": "16/9"
+   "ratio": "16/9",
+   "alt": "Recorrido en video con dron e interiores de una casa para inmobiliaria"
   },
   {
    "id": "expo-iluminacion-anuncio",
@@ -357,7 +396,8 @@
    "poster": "/assets/projects/expo-iluminacion-anuncio.webp",
    "client": "Expo Eléctrica",
    "title": "Anuncio Expo Eléctrica Iluminación",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Anuncio en video para Expo Eléctrica Iluminación en Expo Santa Fe, CDMX"
   },
   {
    "id": "expo-electrica-invitacion",
@@ -366,7 +406,8 @@
    "poster": "/assets/projects/expo-electrica-invitacion.webp",
    "client": "Expo Eléctrica",
    "title": "Invitación con expositor",
-   "ratio": "9/16"
+   "ratio": "9/16",
+   "alt": "Video invitación con expositor para Expo Eléctrica Internacional en Expo Santa Fe, CDMX"
   },
   {
    "id": "expo-iluminacion-post",
@@ -374,7 +415,8 @@
    "src": "/assets/projects/expo-iluminacion-post.webp",
    "client": "Expo Eléctrica",
    "title": "Pieza de pre registro",
-   "ratio": "1/1"
+   "ratio": "1/1",
+   "alt": "Publicación de pre registro para Expo Eléctrica Iluminación en Expo Santa Fe, CDMX"
   }
  ],
  "hero": {

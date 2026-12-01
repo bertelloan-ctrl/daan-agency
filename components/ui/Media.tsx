@@ -7,7 +7,7 @@ import type { Piece } from "@/lib/content";
 export function Media({ p, className = "", eager = false }: { p: Piece; className?: string; eager?: boolean }) {
   if (p.kind === "image") {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img className={`media ${className}`} src={p.src} alt={`${p.title}, ${p.client}`} loading={eager ? "eager" : "lazy"} decoding="async" />;
+    return <img className={`media ${className}`} src={p.src} alt={p.alt} loading={eager ? "eager" : "lazy"} decoding="async" />;
   }
   return (
     <video
@@ -18,7 +18,7 @@ export function Media({ p, className = "", eager = false }: { p: Piece; classNam
       loop
       playsInline
       preload="none"
-      aria-label={`${p.title}, ${p.client}`}
+      aria-label={p.alt}
     />
   );
 }

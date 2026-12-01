@@ -20,10 +20,10 @@ export function BeforeAfter() {
           {items.map((it, i) => (
             <div key={it.id} className={`ba${i === 0 ? " on" : ""}`} data-ba={i} style={{ ["--pos" as string]: "50%" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="ba-after" src={it.after} alt={`Después: ${it.label}, ${client}`} loading="lazy" />
+              <img className="ba-after" src={it.after} alt={`Después de ${it.label.toLowerCase()} en ${client}, salón en CDMX`} loading="lazy" />
               <div className="ba-before">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={it.before} alt={`Antes: ${it.label}, ${client}`} loading="lazy" />
+                <img src={it.before} alt={`Antes de ${it.label.toLowerCase()} en ${client}, salón en CDMX`} loading="lazy" />
               </div>
               <span className="ba-tag l">Antes</span><span className="ba-tag r">Después</span>
               <div className="ba-handle" aria-hidden="true"><i /></div>

@@ -1,11 +1,24 @@
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+/** Dominio de producción. NEXT_PUBLIC_SITE_URL o SITE_URL pueden sobreescribirlo, pero solo con
+ *  un dominio público real (https y con punto en el nombre): una dirección de desarrollo se ignora. */
+const PROD_URL = "https://daanagencymex.com";
+
+function publicUrl(value: string | undefined): string | null {
+  try {
+    const u = new URL((value ?? "").trim());
+    return u.protocol === "https:" && u.hostname.includes(".") && !u.hostname.startsWith("127.") ? u.origin : null;
+  } catch {
+    return null;
+  }
+}
+
+const siteUrl = publicUrl(process.env.NEXT_PUBLIC_SITE_URL) ?? publicUrl(process.env.SITE_URL) ?? PROD_URL;
 
 export const site = {
   name: "DAAN Agency",
   url: siteUrl,
-  title: "DAAN Agency | Marketing, Contenido y Publicidad",
+  title: "Agencia de Marketing Digital en CDMX | DAAN Agency",
   description:
-    "Estrategia, contenido, publicidad y páginas web para marcas y negocios que quieren crecer. Creamos campañas, contenido y sitios enfocados en resultados.",
+    "Agencia de marketing digital en CDMX. Meta Ads, contenido, grabación y páginas web para salones, restaurantes, clínicas y hoteles. +40 marcas ya pautan.",
   whatsapp: {
     display: "+52 55 2519 5417",
     href: "https://wa.me/message/OSTLZT6JUHHZO1",

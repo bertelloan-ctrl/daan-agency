@@ -9,7 +9,7 @@ function Row({ items, reverse, duration }: { items: Client[]; reverse?: boolean;
         {[...items, ...items].map((c, i) => (
           <li key={`${c.name}-${i}`} aria-hidden={i >= items.length || undefined}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={c.logo} alt={i < items.length ? c.name : ""} style={{ height: `calc(var(--lh) * ${c.scale ?? 1})` }} />
+            <img src={c.logo} alt={i < items.length ? `Logo de ${c.name}` : ""} style={{ height: `calc(var(--lh) * ${c.scale ?? 1})` }} />
           </li>
         ))}
       </ul>

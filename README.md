@@ -7,12 +7,12 @@ El movimiento corre con un solo script ligero (`lib/interactions.js`, sin depend
 
 ```bash
 npm install
-npm run dev          # http://localhost:3000
-npm run build        # producción (Vercel lo hace solo)
+npm run dev          # abre la dirección que muestra la terminal
+npm run build        # producción (Netlify lo hace solo)
 npm run preview      # genera una versión estática en /out
 ```
 
-En Vercel define `NEXT_PUBLIC_SITE_URL=https://tu-dominio.com`.
+En Netlify define `NEXT_PUBLIC_SITE_URL` y `SITE_URL` con `https://daanagencymex.com`. Si faltan, el sitio usa ese dominio de todas formas.
 
 ## Dónde se edita todo
 
